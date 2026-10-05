@@ -1,0 +1,18 @@
+*.iml
+.gradle/
+.kotlinc/
+.kotlin/
+.idea/
+**/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+.DS_Store
+Thumbs.db
+outputs/
+# Local sample pages and conversation artifacts are not Android Studio source.
+*.html
+*_essay.txt
+conversation_essay.txt
+heaviest_processes.txt
